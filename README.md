@@ -18,17 +18,28 @@ The extension lives in [`MindPortal/`](MindPortal/).
 | **Break reminders** | Sends a notification after a set number of minutes of continuous productive work. |
 | **Analytics** | The options page has Chart.js bar, pie, and line charts, plus a 90-day streak calendar. |
 
-## Install
+## Setup
 
-```bash
-cd MindPortal
-npm install
-npm run build
-```
+You need [Node.js](https://nodejs.org/) 18 or newer (which includes npm), Git and Google Chrome.
 
-1. Open `chrome://extensions`
-2. Turn on **Developer mode**
-3. Click **Load unpacked** and select `MindPortal/dist/`
+1. **Clone and build:**
+   ```bash
+   git clone https://github.com/Rubixion/mindportal.git
+   cd mindportal/MindPortal
+   npm install
+   npm run build
+   ```
+   This puts the built extension in `MindPortal/dist/`.
+2. **Load it into Chrome:**
+   1. Go to `chrome://extensions`
+   2. Turn on **Developer mode** (top right)
+   3. Click **Load unpacked** and choose the `MindPortal/dist/` folder
+3. **Pin it:** click the puzzle-piece icon in Chrome's toolbar and pin MindPortal. Then open
+   any normal web page and click the owl, or press **Alt+M**. It doesn't run on
+   `chrome://` pages or the Chrome Web Store.
+
+To update, run `git pull` and `npm run build`, then click the reload icon on MindPortal's
+card in `chrome://extensions`. Your data stays.
 
 ## Development
 
