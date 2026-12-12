@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "MindPortal",
   "version": "2.0.0",
-  "description": "Your focus companion: an in-page panel for notes, lists, calendar, habits and saved pages, plus focus tracking, site warnings and streaks.",
+  "description": "A calm focus companion: in-page notes, lists, calendar, habits and saved pages, plus focus tracking, site warnings and streaks.",
   "icons": {
     "16": "assets/icons/icon16.png",
     "32": "assets/icons/icon32.png",

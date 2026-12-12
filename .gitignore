@@ -1,0 +1,18 @@
+# Dependencies (run `npm install` in MindPortal/ to get them)
+node_modules/
+
+# Logs, coverage and local env files
+*.log
+npm-debug.log*
+coverage/
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packaged extension zips for the Chrome Web Store
+*.zip
